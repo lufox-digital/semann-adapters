@@ -1,5 +1,8 @@
 # semann adapters
 
+> [!NOTE]
+> This repository is archived and gets no updates. Its base image and the download address of Stanbol belong to software of 2017.
+
 > Start compatible adapters to _[semann](https://lufox-digital.github.io/semann/)_, your content enhancer.
 
 ## Included adapter
